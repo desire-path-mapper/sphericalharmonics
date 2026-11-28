@@ -21,7 +21,7 @@
         try {
             // Check storage before counting anything; preserve the old copy for recovery.
             queue();
-            var token=cookie('cgi_session'), tab=sessionStorage.getItem('cgi_tab') || '', theme=localStorage.getItem('sh-theme'), me=null, fingerprint='';
+            var token=cookie('cgi_session'), tab=localStorage.getItem('cgi_tab') || sessionStorage.getItem('cgi_tab') || '', theme=localStorage.getItem('sh-theme'), me=null, fingerprint='';
             if(token) {
                 me=await post('/me',{auth:token});
                 var bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(token));
