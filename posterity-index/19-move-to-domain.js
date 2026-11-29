@@ -11,9 +11,18 @@
         return items;
     }
     function post(path,body) {
-        var controller=new AbortController(), timer=setTimeout(function(){controller.abort();},10000);
-        return fetch(api+path,{method:'POST',body:new URLSearchParams(body),signal:controller.signal,credentials:'omit',referrerPolicy:'no-referrer'})
-            .then(function(r){if(!r.ok && !(path==='/votes' && r.status===409))throw new Error();return r.json();}).finally(function(){clearTimeout(timer);});
+        var form=new URLSearchParams(body), deadline=Date.now()+20000;
+        function attempt() {
+            var controller=new AbortController(),timer=setTimeout(function(){controller.abort();},Math.min(10000,Math.max(1,deadline-Date.now())));
+            return fetch(api+path,{method:'POST',body:form,signal:controller.signal,credentials:'omit',referrerPolicy:'no-referrer'})
+                .finally(function(){clearTimeout(timer);})
+                .then(function(r){
+                    var wait=Math.max(250,(Number(r.headers.get('Retry-After'))||1)*1000);
+                    if(r.status===503 && Date.now()+wait<deadline)return new Promise(function(resolve){setTimeout(resolve,wait);}).then(attempt);
+                    if(!r.ok && !(path==='/votes' && r.status===409))throw new Error();return r.json();
+                });
+        }
+        return attempt();
     }
     async function move() {
         if(busy)return;busy=true;retry.hidden=true;
