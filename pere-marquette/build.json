@@ -1,0 +1,17 @@
+{
+ "build": "20261130T230308Z-afd9d59",
+ "entry": "assets/index-Tax250TB.js",
+ "css": [
+  "assets/index-Beol2OgE.css"
+ ],
+ "integrity": {
+  "assets/20-route-in-a-worker-B0UnfRj9.js": "sha384-mk4quRvHbHshlW6a7Xi+PosGnovm3LGG2XY2x5/7Q2nYDi5ORX12UBS2XoYA97iv",
+  "assets/index-Beol2OgE.css": "sha384-RTxpdel4J6Tc6ozY9bturrYv8wuOJflvcDJCzAuCBg4d0SgJGLnk9zh6rLbg4KtJ",
+  "assets/index-Tax250TB.js": "sha384-o4DDUxzlW1Nfeu+4OwaiCkdN7nsoq/BvJuK9rranv8Ba47INoRsCm9PVYuJNyx5s"
+ },
+ "content": "1cb8da68a6f3ade18ac2c51e4856db5bc1435d2fe354f1b77f55fd75c5f4cbcf",
+ "env": "pere-marquette",
+ "commit": "afd9d5972630dc9942c0b3e887d425c932f68a9f",
+ "area": "pere-marquette",
+ "publishedAt": "2026-11-30T23:06:29Z"
+}

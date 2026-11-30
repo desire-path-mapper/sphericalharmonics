@@ -1,0 +1,110 @@
+{
+ "10-fetch-the-ground/data/pere-marquette/heights-middle.i16.gz": {
+  "bytes": 103,
+  "sha256": "8e79d2b840c4c1388c9cdb0abf2077d4f361e00741c4b6f7e80e273c6d30f7cc"
+ },
+ "10-fetch-the-ground/data/pere-marquette/heights-middle.json": {
+  "bytes": 804,
+  "sha256": "c9cf12eac58b93d3f114a0f4a91d61cfa7767ac591ffe67981b2475d587334d8"
+ },
+ "10-fetch-the-ground/data/pere-marquette/heights.i16.gz": {
+  "bytes": 1129,
+  "sha256": "2be6825f364330907f56a109fe1eff3f3bff9680c6955e54c725904bb5677414"
+ },
+ "10-fetch-the-ground/data/pere-marquette/heights.json": {
+  "bytes": 851,
+  "sha256": "d3d52f6fb5cf2df363ee54e2ac603045a6aab491bc13b371ade6ddee201aa344"
+ },
+ "10-fetch-the-ground/data/pere-marquette/in-the-park.json": {
+  "bytes": 8132,
+  "sha256": "ca0376fdb3f7be18165cc9cb8e48ef83f780ed8f3a9a98d01f798a1f7f73b427"
+ },
+ "10-fetch-the-ground/data/pere-marquette/ortho-middle-web.jpg": {
+  "bytes": 631,
+  "sha256": "c1f3e24601b1f7468efbeffb4260c72c48781e6ca61c6ab2671f87a02f1c32ba"
+ },
+ "10-fetch-the-ground/data/pere-marquette/ortho-web.jpg": {
+  "bytes": 631,
+  "sha256": "c1f3e24601b1f7468efbeffb4260c72c48781e6ca61c6ab2671f87a02f1c32ba"
+ },
+ "10-fetch-the-ground/data/pere-marquette/provenance.json": {
+  "bytes": 1825,
+  "sha256": "ce0aa343022dfc3c3aabc4553d4eb070dcded9603e2f850c58e02b6c45f4967b"
+ },
+ "10-fetch-the-ground/data/pere-marquette/region.json": {
+  "bytes": 2353,
+  "sha256": "1792058bb0e9e637efd22f151f3a149dce66ee95a3e78c2e2672a7aafc622f87"
+ },
+ "10-fetch-the-ground/data/pere-marquette/site-features.geojson": {
+  "bytes": 42,
+  "sha256": "ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c"
+ },
+ "10-fetch-the-ground/data/pere-marquette/site.json": {
+  "bytes": 140665,
+  "sha256": "d079a47dc8eef491e44a40f1401f5415da903c4a6b2c28be261d49ec545a9e06"
+ },
+ "10-fetch-the-ground/data/pere-marquette/streets.json": {
+  "bytes": 216472,
+  "sha256": "bd5f769dabbac453e79355d4a911b9381cf8e7490444a6d18a68ebc81aeff397"
+ },
+ "15-scan-the-structures/data/pere-marquette/buildings-web.json": {
+  "bytes": 30827,
+  "sha256": "b0964dab7691f8a3e5db4a4e05cacb2ca022f70631f1998a8d44e89a34298fae"
+ },
+ "15-scan-the-structures/data/pere-marquette/buildings.i16.gz": {
+  "bytes": 67858,
+  "sha256": "b690cbe465b2103316e7e0f99f0de53da1c5dd650cf09e9eb88831e73b2ee678"
+ },
+ "15-scan-the-structures/data/pere-marquette/decks.json": {
+  "bytes": 95,
+  "sha256": "e8098fd61814cea7a27af2d70f1d6620764f1414a7e795442ef56f863ef5ac16"
+ },
+ "15-scan-the-structures/data/pere-marquette/piers.json": {
+  "bytes": 93,
+  "sha256": "194515ae21c584f5b7cdbe256f364f7567d69f9900716869bed63cf403cb110d"
+ },
+ "15-scan-the-structures/data/pere-marquette/play-areas.json": {
+  "bytes": 5064,
+  "sha256": "71f3fb7036a4981daea75136d7cff34c22fd0b673c1d1b4f42ee2136aaf003ad"
+ },
+ "15-scan-the-structures/data/pere-marquette/scan.json": {
+  "bytes": 605,
+  "sha256": "04da5d84155a25bbeb48290d49af9aafdf66af72bd579980508d669796b0872b"
+ },
+ "15-scan-the-structures/data/pere-marquette/street-names.json": {
+  "bytes": 3314,
+  "sha256": "df9562cae18eb7f07410e5ab296053eaa2341dc74da6b7cbf0b0c70ee3372bf7"
+ },
+ "15-scan-the-structures/data/pere-marquette/surfaces-ground.i16.gz": {
+  "bytes": 474365,
+  "sha256": "6e8ff731f1b14a234d07c4e497ab21547c08b4ed785a654a28969792912f3392"
+ },
+ "15-scan-the-structures/data/pere-marquette/surfaces-ground.json": {
+  "bytes": 7624,
+  "sha256": "eaa0f8736b458f8f8dfc1d946bbc9732e8b87793fc52fb9d53c005a9f4eb7b5e"
+ },
+ "15-scan-the-structures/data/pere-marquette/surfaces-ground.u16.gz": {
+  "bytes": 618752,
+  "sha256": "290ff2a0865ed1c62e02601fffeb6c185f5f37646c2fa8454fda27f910ab1fa0"
+ },
+ "15-scan-the-structures/data/pere-marquette/surfaces-lines.i16.gz": {
+  "bytes": 41601,
+  "sha256": "1533d187d52e7a15b10df72cb547e5aacb8ac1061bf84d91104665815d43450e"
+ },
+ "15-scan-the-structures/data/pere-marquette/surfaces-lines.json": {
+  "bytes": 4511,
+  "sha256": "041b3bda85e8870bfc5f04e412b58d06c10cb7effaf76afac8140955a17f6e5a"
+ },
+ "15-scan-the-structures/data/pere-marquette/surfaces-lines.u16.gz": {
+  "bytes": 2774,
+  "sha256": "eb908c2eb95160b3d84e979cbc66df41c5f43b398b374384a215118660262533"
+ },
+ "15-scan-the-structures/data/pere-marquette/trees-web.json": {
+  "bytes": 6151,
+  "sha256": "b9830e2988885f6d612d2f7187acf7a1b704dd7f4d0d4af860e45037c622b681"
+ },
+ "15-scan-the-structures/data/pere-marquette/trees.i16.gz": {
+  "bytes": 11261,
+  "sha256": "96cd9a8e06059c44b52851ae89d0a27638876aa1672465ad3724a65f278cb8b9"
+ }
+}
