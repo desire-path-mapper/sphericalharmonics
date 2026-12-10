@@ -1,0 +1,88 @@
+{
+  "title": "Exit 12N \u00b7 Meadows and play",
+  "proposals": [
+    {
+      "id": "a63a5b43",
+      "label": "Tables and seating",
+      "location": "Left half of the old roadbed, opposite the existing meadow"
+    },
+    {
+      "id": "a3c86ad9",
+      "label": "Basketball hoop",
+      "location": "Left half of the old roadbed, beyond the seating zone"
+    },
+    {
+      "id": "6a536daa",
+      "label": "Pollinator meadow",
+      "location": "Right side starting about 35 m ahead, extending the existing fenced meadow"
+    }
+  ],
+  "images": {
+    "before": {
+      "file": "images/before.jpg",
+      "proposal_ids": []
+    },
+    "6a536daa": {
+      "file": "images/6a536daa.jpg",
+      "proposal_ids": [
+        "6a536daa"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "a3c86ad9": {
+      "file": "images/a3c86ad9.jpg",
+      "proposal_ids": [
+        "a3c86ad9"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "a63a5b43": {
+      "file": "images/a63a5b43.jpg",
+      "proposal_ids": [
+        "a63a5b43"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6a536daa+a3c86ad9": {
+      "file": "images/6a536daa+a3c86ad9.jpg",
+      "proposal_ids": [
+        "6a536daa",
+        "a3c86ad9"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6a536daa+a63a5b43": {
+      "file": "images/6a536daa+a63a5b43.jpg",
+      "proposal_ids": [
+        "6a536daa",
+        "a63a5b43"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "a3c86ad9+a63a5b43": {
+      "file": "images/a3c86ad9+a63a5b43.jpg",
+      "proposal_ids": [
+        "a3c86ad9",
+        "a63a5b43"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6a536daa+a3c86ad9+a63a5b43": {
+      "file": "images/6a536daa+a3c86ad9+a63a5b43.jpg",
+      "proposal_ids": [
+        "6a536daa",
+        "a3c86ad9",
+        "a63a5b43"
+      ],
+      "width": 1024,
+      "height": 683
+    }
+  },
+  "before_sha256": "0edcceea431f573cc3ae2b36be687a92e6fa4fe0b3cb3878d637f5507a952d93"
+}

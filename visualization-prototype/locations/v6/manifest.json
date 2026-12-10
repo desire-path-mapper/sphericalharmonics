@@ -1,0 +1,88 @@
+{
+  "title": "Exit 12N \u00b7 Old roadbed",
+  "proposals": [
+    {
+      "id": "028ef097",
+      "label": "Greenway",
+      "location": "Slope side on the left"
+    },
+    {
+      "id": "fd2286ce",
+      "label": "Remove the old roadbed",
+      "location": "Existing asphalt road beneath the camera and into the distance"
+    },
+    {
+      "id": "d4ffae75",
+      "label": "Amtrak gravel storage",
+      "location": "Rail side on the right"
+    }
+  ],
+  "images": {
+    "before": {
+      "file": "images/before.jpg",
+      "proposal_ids": []
+    },
+    "028ef097": {
+      "file": "images/028ef097.jpg",
+      "proposal_ids": [
+        "028ef097"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "d4ffae75": {
+      "file": "images/d4ffae75.jpg",
+      "proposal_ids": [
+        "d4ffae75"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "fd2286ce": {
+      "file": "images/fd2286ce.jpg",
+      "proposal_ids": [
+        "fd2286ce"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+d4ffae75": {
+      "file": "images/028ef097+d4ffae75.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "d4ffae75"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+fd2286ce": {
+      "file": "images/028ef097+fd2286ce.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "fd2286ce"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "d4ffae75+fd2286ce": {
+      "file": "images/d4ffae75+fd2286ce.jpg",
+      "proposal_ids": [
+        "d4ffae75",
+        "fd2286ce"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+d4ffae75+fd2286ce": {
+      "file": "images/028ef097+d4ffae75+fd2286ce.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "d4ffae75",
+        "fd2286ce"
+      ],
+      "width": 1024,
+      "height": 683
+    }
+  },
+  "before_sha256": "0d532734ab8b02b289dd687a9390d311e404e6ea87db53b73a11f2295eda0d60"
+}

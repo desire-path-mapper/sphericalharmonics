@@ -1,0 +1,169 @@
+{
+  "title": "Exit 12N \u00b7 Mid-ramp gathering place",
+  "proposals": [
+    {
+      "id": "6bab1551",
+      "label": "Seating area",
+      "location": "Cluster in the central plaza area"
+    },
+    {
+      "id": "070fee49",
+      "label": "Rain garden",
+      "location": "Far end of the plaza area"
+    },
+    {
+      "id": "c2f34511",
+      "label": "Market stalls",
+      "location": "Slope-side end of the plaza area"
+    },
+    {
+      "id": "6533233e",
+      "label": "Food truck",
+      "location": "Edge of the plaza beside the market-stall zone"
+    }
+  ],
+  "images": {
+    "before": {
+      "file": "images/before.jpg",
+      "proposal_ids": []
+    },
+    "070fee49": {
+      "file": "images/070fee49.jpg",
+      "proposal_ids": [
+        "070fee49"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6533233e": {
+      "file": "images/6533233e.jpg",
+      "proposal_ids": [
+        "6533233e"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6bab1551": {
+      "file": "images/6bab1551.jpg",
+      "proposal_ids": [
+        "6bab1551"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "c2f34511": {
+      "file": "images/c2f34511.jpg",
+      "proposal_ids": [
+        "c2f34511"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "070fee49+6533233e": {
+      "file": "images/070fee49+6533233e.jpg",
+      "proposal_ids": [
+        "070fee49",
+        "6533233e"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "070fee49+6bab1551": {
+      "file": "images/070fee49+6bab1551.jpg",
+      "proposal_ids": [
+        "070fee49",
+        "6bab1551"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "070fee49+c2f34511": {
+      "file": "images/070fee49+c2f34511.jpg",
+      "proposal_ids": [
+        "070fee49",
+        "c2f34511"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6533233e+6bab1551": {
+      "file": "images/6533233e+6bab1551.jpg",
+      "proposal_ids": [
+        "6533233e",
+        "6bab1551"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6533233e+c2f34511": {
+      "file": "images/6533233e+c2f34511.jpg",
+      "proposal_ids": [
+        "6533233e",
+        "c2f34511"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6bab1551+c2f34511": {
+      "file": "images/6bab1551+c2f34511.jpg",
+      "proposal_ids": [
+        "6bab1551",
+        "c2f34511"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "070fee49+6533233e+6bab1551": {
+      "file": "images/070fee49+6533233e+6bab1551.jpg",
+      "proposal_ids": [
+        "070fee49",
+        "6533233e",
+        "6bab1551"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "070fee49+6533233e+c2f34511": {
+      "file": "images/070fee49+6533233e+c2f34511.jpg",
+      "proposal_ids": [
+        "070fee49",
+        "6533233e",
+        "c2f34511"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "070fee49+6bab1551+c2f34511": {
+      "file": "images/070fee49+6bab1551+c2f34511.jpg",
+      "proposal_ids": [
+        "070fee49",
+        "6bab1551",
+        "c2f34511"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6533233e+6bab1551+c2f34511": {
+      "file": "images/6533233e+6bab1551+c2f34511.jpg",
+      "proposal_ids": [
+        "6533233e",
+        "6bab1551",
+        "c2f34511"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "070fee49+6533233e+6bab1551+c2f34511": {
+      "file": "images/070fee49+6533233e+6bab1551+c2f34511.jpg",
+      "proposal_ids": [
+        "070fee49",
+        "6533233e",
+        "6bab1551",
+        "c2f34511"
+      ],
+      "width": 1024,
+      "height": 683
+    }
+  },
+  "before_sha256": "36383185450ce89ca44bbc8a9c57ff3d3bc619796f804452f3ee9a0f31476562"
+}

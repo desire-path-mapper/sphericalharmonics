@@ -1,0 +1,88 @@
+{
+  "title": "Exit 12N \u00b7 South end bridge",
+  "proposals": [
+    {
+      "id": "3e88a30e",
+      "label": "Pedestrian bridge",
+      "location": "Across the parkway from the hillside to the riverside path"
+    },
+    {
+      "id": "ef6fbee6",
+      "label": "Stairs up the slope",
+      "location": "East hillside, connecting existing ground to the upper park path"
+    },
+    {
+      "id": "f4405ae2",
+      "label": "Barbecue area",
+      "location": "Sixteen-metre clearing at the foot of the slope"
+    }
+  ],
+  "images": {
+    "before": {
+      "file": "images/before.jpg",
+      "proposal_ids": []
+    },
+    "3e88a30e": {
+      "file": "images/3e88a30e.jpg",
+      "proposal_ids": [
+        "3e88a30e"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "ef6fbee6": {
+      "file": "images/ef6fbee6.jpg",
+      "proposal_ids": [
+        "ef6fbee6"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "f4405ae2": {
+      "file": "images/f4405ae2.jpg",
+      "proposal_ids": [
+        "f4405ae2"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "3e88a30e+ef6fbee6": {
+      "file": "images/3e88a30e+ef6fbee6.jpg",
+      "proposal_ids": [
+        "3e88a30e",
+        "ef6fbee6"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "3e88a30e+f4405ae2": {
+      "file": "images/3e88a30e+f4405ae2.jpg",
+      "proposal_ids": [
+        "3e88a30e",
+        "f4405ae2"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "ef6fbee6+f4405ae2": {
+      "file": "images/ef6fbee6+f4405ae2.jpg",
+      "proposal_ids": [
+        "ef6fbee6",
+        "f4405ae2"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "3e88a30e+ef6fbee6+f4405ae2": {
+      "file": "images/3e88a30e+ef6fbee6+f4405ae2.jpg",
+      "proposal_ids": [
+        "3e88a30e",
+        "ef6fbee6",
+        "f4405ae2"
+      ],
+      "width": 1024,
+      "height": 683
+    }
+  },
+  "before_sha256": "46240856c2aff5d38483dd65560042f3f7c6ae7e79943a3aa9aedf82f182eaab"
+}

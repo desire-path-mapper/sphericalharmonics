@@ -1,0 +1,272 @@
+{
+  "title": "Exit 12N \u00b7 St Clair Place",
+  "proposals": [
+    {
+      "id": "f9275f1f",
+      "label": "Community garden",
+      "location": "Corner lot on the left at the end of the ramp"
+    },
+    {
+      "id": "5bcd4ddd",
+      "label": "Metro-North station",
+      "location": "Behind the tall rail fence on the left; entrance near St Clair Place"
+    },
+    {
+      "id": "2b762eb1",
+      "label": "Bike parking",
+      "location": "Beside the crosswalk at St Clair Place"
+    },
+    {
+      "id": "602a6801",
+      "label": "Bike repair stand",
+      "location": "Beside the crosswalk, next to the bike parking zone"
+    },
+    {
+      "id": "e98223ca",
+      "label": "Market stalls",
+      "location": "Plaza beneath the viaduct arches on the right"
+    }
+  ],
+  "images": {
+    "before": {
+      "file": "images/before.jpg",
+      "proposal_ids": []
+    },
+    "2b762eb1": {
+      "file": "images/2b762eb1.jpg",
+      "proposal_ids": [
+        "2b762eb1"
+      ]
+    },
+    "5bcd4ddd": {
+      "file": "images/5bcd4ddd.jpg",
+      "proposal_ids": [
+        "5bcd4ddd"
+      ]
+    },
+    "602a6801": {
+      "file": "images/602a6801.jpg",
+      "proposal_ids": [
+        "602a6801"
+      ]
+    },
+    "e98223ca": {
+      "file": "images/e98223ca.jpg",
+      "proposal_ids": [
+        "e98223ca"
+      ]
+    },
+    "f9275f1f": {
+      "file": "images/f9275f1f.jpg",
+      "proposal_ids": [
+        "f9275f1f"
+      ]
+    },
+    "2b762eb1+5bcd4ddd": {
+      "file": "images/2b762eb1+5bcd4ddd.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "5bcd4ddd"
+      ]
+    },
+    "2b762eb1+602a6801": {
+      "file": "images/2b762eb1+602a6801.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "602a6801"
+      ]
+    },
+    "2b762eb1+e98223ca": {
+      "file": "images/2b762eb1+e98223ca.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "e98223ca"
+      ]
+    },
+    "2b762eb1+f9275f1f": {
+      "file": "images/2b762eb1+f9275f1f.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "f9275f1f"
+      ]
+    },
+    "5bcd4ddd+602a6801": {
+      "file": "images/5bcd4ddd+602a6801.jpg",
+      "proposal_ids": [
+        "5bcd4ddd",
+        "602a6801"
+      ]
+    },
+    "5bcd4ddd+e98223ca": {
+      "file": "images/5bcd4ddd+e98223ca.jpg",
+      "proposal_ids": [
+        "5bcd4ddd",
+        "e98223ca"
+      ]
+    },
+    "5bcd4ddd+f9275f1f": {
+      "file": "images/5bcd4ddd+f9275f1f.jpg",
+      "proposal_ids": [
+        "5bcd4ddd",
+        "f9275f1f"
+      ]
+    },
+    "602a6801+e98223ca": {
+      "file": "images/602a6801+e98223ca.jpg",
+      "proposal_ids": [
+        "602a6801",
+        "e98223ca"
+      ]
+    },
+    "602a6801+f9275f1f": {
+      "file": "images/602a6801+f9275f1f.jpg",
+      "proposal_ids": [
+        "602a6801",
+        "f9275f1f"
+      ]
+    },
+    "e98223ca+f9275f1f": {
+      "file": "images/e98223ca+f9275f1f.jpg",
+      "proposal_ids": [
+        "e98223ca",
+        "f9275f1f"
+      ]
+    },
+    "2b762eb1+5bcd4ddd+602a6801": {
+      "file": "images/2b762eb1+5bcd4ddd+602a6801.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "5bcd4ddd",
+        "602a6801"
+      ]
+    },
+    "2b762eb1+5bcd4ddd+e98223ca": {
+      "file": "images/2b762eb1+5bcd4ddd+e98223ca.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "5bcd4ddd",
+        "e98223ca"
+      ]
+    },
+    "2b762eb1+5bcd4ddd+f9275f1f": {
+      "file": "images/2b762eb1+5bcd4ddd+f9275f1f.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "5bcd4ddd",
+        "f9275f1f"
+      ]
+    },
+    "2b762eb1+602a6801+e98223ca": {
+      "file": "images/2b762eb1+602a6801+e98223ca.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "602a6801",
+        "e98223ca"
+      ]
+    },
+    "2b762eb1+602a6801+f9275f1f": {
+      "file": "images/2b762eb1+602a6801+f9275f1f.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "602a6801",
+        "f9275f1f"
+      ]
+    },
+    "2b762eb1+e98223ca+f9275f1f": {
+      "file": "images/2b762eb1+e98223ca+f9275f1f.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "e98223ca",
+        "f9275f1f"
+      ]
+    },
+    "5bcd4ddd+602a6801+e98223ca": {
+      "file": "images/5bcd4ddd+602a6801+e98223ca.jpg",
+      "proposal_ids": [
+        "5bcd4ddd",
+        "602a6801",
+        "e98223ca"
+      ]
+    },
+    "5bcd4ddd+602a6801+f9275f1f": {
+      "file": "images/5bcd4ddd+602a6801+f9275f1f.jpg",
+      "proposal_ids": [
+        "5bcd4ddd",
+        "602a6801",
+        "f9275f1f"
+      ]
+    },
+    "5bcd4ddd+e98223ca+f9275f1f": {
+      "file": "images/5bcd4ddd+e98223ca+f9275f1f.jpg",
+      "proposal_ids": [
+        "5bcd4ddd",
+        "e98223ca",
+        "f9275f1f"
+      ]
+    },
+    "602a6801+e98223ca+f9275f1f": {
+      "file": "images/602a6801+e98223ca+f9275f1f.jpg",
+      "proposal_ids": [
+        "602a6801",
+        "e98223ca",
+        "f9275f1f"
+      ]
+    },
+    "2b762eb1+5bcd4ddd+602a6801+e98223ca": {
+      "file": "images/2b762eb1+5bcd4ddd+602a6801+e98223ca.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "5bcd4ddd",
+        "602a6801",
+        "e98223ca"
+      ]
+    },
+    "2b762eb1+5bcd4ddd+602a6801+f9275f1f": {
+      "file": "images/2b762eb1+5bcd4ddd+602a6801+f9275f1f.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "5bcd4ddd",
+        "602a6801",
+        "f9275f1f"
+      ]
+    },
+    "2b762eb1+5bcd4ddd+e98223ca+f9275f1f": {
+      "file": "images/2b762eb1+5bcd4ddd+e98223ca+f9275f1f.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "5bcd4ddd",
+        "e98223ca",
+        "f9275f1f"
+      ]
+    },
+    "2b762eb1+602a6801+e98223ca+f9275f1f": {
+      "file": "images/2b762eb1+602a6801+e98223ca+f9275f1f.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "602a6801",
+        "e98223ca",
+        "f9275f1f"
+      ]
+    },
+    "5bcd4ddd+602a6801+e98223ca+f9275f1f": {
+      "file": "images/5bcd4ddd+602a6801+e98223ca+f9275f1f.jpg",
+      "proposal_ids": [
+        "5bcd4ddd",
+        "602a6801",
+        "e98223ca",
+        "f9275f1f"
+      ]
+    },
+    "2b762eb1+5bcd4ddd+602a6801+e98223ca+f9275f1f": {
+      "file": "images/2b762eb1+5bcd4ddd+602a6801+e98223ca+f9275f1f.jpg",
+      "proposal_ids": [
+        "2b762eb1",
+        "5bcd4ddd",
+        "602a6801",
+        "e98223ca",
+        "f9275f1f"
+      ]
+    }
+  },
+  "before_sha256": "8846c0c7575fc0d8ba9742afcda15035759e03607e2428185dd8147be57576b1"
+}

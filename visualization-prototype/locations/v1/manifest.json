@@ -1,0 +1,334 @@
+{
+  "title": "Exit 12N \u00b7 South stretch",
+  "proposals": [
+    {
+      "id": "028ef097",
+      "label": "Greenway",
+      "location": "Slope side on the left, running the length of the frame"
+    },
+    {
+      "id": "83a341ea",
+      "label": "Parallel boardwalks",
+      "location": "Two parallel routes toward the river side from just past the bike parking zone"
+    },
+    {
+      "id": "6e4cb3e5",
+      "label": "Long boardwalk",
+      "location": "Middle of the old roadbed, starting at the bottom of the frame"
+    },
+    {
+      "id": "16da6f40",
+      "label": "Bike parking",
+      "location": "About 40 m ahead on the left"
+    },
+    {
+      "id": "25fbf456",
+      "label": "Composting landscape",
+      "location": "River-side strip beyond the bike parking zone"
+    }
+  ],
+  "images": {
+    "before": {
+      "file": "images/before.jpg",
+      "proposal_ids": []
+    },
+    "028ef097": {
+      "file": "images/028ef097.jpg",
+      "proposal_ids": [
+        "028ef097"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "16da6f40": {
+      "file": "images/16da6f40.jpg",
+      "proposal_ids": [
+        "16da6f40"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "25fbf456": {
+      "file": "images/25fbf456.jpg",
+      "proposal_ids": [
+        "25fbf456"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6e4cb3e5": {
+      "file": "images/6e4cb3e5.jpg",
+      "proposal_ids": [
+        "6e4cb3e5"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "83a341ea": {
+      "file": "images/83a341ea.jpg",
+      "proposal_ids": [
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+16da6f40": {
+      "file": "images/028ef097+16da6f40.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "16da6f40"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+25fbf456": {
+      "file": "images/028ef097+25fbf456.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "25fbf456"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+6e4cb3e5": {
+      "file": "images/028ef097+6e4cb3e5.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "6e4cb3e5"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+83a341ea": {
+      "file": "images/028ef097+83a341ea.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "16da6f40+25fbf456": {
+      "file": "images/16da6f40+25fbf456.jpg",
+      "proposal_ids": [
+        "16da6f40",
+        "25fbf456"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "16da6f40+6e4cb3e5": {
+      "file": "images/16da6f40+6e4cb3e5.jpg",
+      "proposal_ids": [
+        "16da6f40",
+        "6e4cb3e5"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "16da6f40+83a341ea": {
+      "file": "images/16da6f40+83a341ea.jpg",
+      "proposal_ids": [
+        "16da6f40",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "25fbf456+6e4cb3e5": {
+      "file": "images/25fbf456+6e4cb3e5.jpg",
+      "proposal_ids": [
+        "25fbf456",
+        "6e4cb3e5"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "25fbf456+83a341ea": {
+      "file": "images/25fbf456+83a341ea.jpg",
+      "proposal_ids": [
+        "25fbf456",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6e4cb3e5+83a341ea": {
+      "file": "images/6e4cb3e5+83a341ea.jpg",
+      "proposal_ids": [
+        "6e4cb3e5",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+16da6f40+25fbf456": {
+      "file": "images/028ef097+16da6f40+25fbf456.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "16da6f40",
+        "25fbf456"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+16da6f40+6e4cb3e5": {
+      "file": "images/028ef097+16da6f40+6e4cb3e5.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "16da6f40",
+        "6e4cb3e5"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+16da6f40+83a341ea": {
+      "file": "images/028ef097+16da6f40+83a341ea.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "16da6f40",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+25fbf456+6e4cb3e5": {
+      "file": "images/028ef097+25fbf456+6e4cb3e5.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "25fbf456",
+        "6e4cb3e5"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+25fbf456+83a341ea": {
+      "file": "images/028ef097+25fbf456+83a341ea.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "25fbf456",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+6e4cb3e5+83a341ea": {
+      "file": "images/028ef097+6e4cb3e5+83a341ea.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "6e4cb3e5",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "16da6f40+25fbf456+6e4cb3e5": {
+      "file": "images/16da6f40+25fbf456+6e4cb3e5.jpg",
+      "proposal_ids": [
+        "16da6f40",
+        "25fbf456",
+        "6e4cb3e5"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "16da6f40+25fbf456+83a341ea": {
+      "file": "images/16da6f40+25fbf456+83a341ea.jpg",
+      "proposal_ids": [
+        "16da6f40",
+        "25fbf456",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "16da6f40+6e4cb3e5+83a341ea": {
+      "file": "images/16da6f40+6e4cb3e5+83a341ea.jpg",
+      "proposal_ids": [
+        "16da6f40",
+        "6e4cb3e5",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "25fbf456+6e4cb3e5+83a341ea": {
+      "file": "images/25fbf456+6e4cb3e5+83a341ea.jpg",
+      "proposal_ids": [
+        "25fbf456",
+        "6e4cb3e5",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+16da6f40+25fbf456+6e4cb3e5": {
+      "file": "images/028ef097+16da6f40+25fbf456+6e4cb3e5.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "16da6f40",
+        "25fbf456",
+        "6e4cb3e5"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+16da6f40+25fbf456+83a341ea": {
+      "file": "images/028ef097+16da6f40+25fbf456+83a341ea.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "16da6f40",
+        "25fbf456",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+16da6f40+6e4cb3e5+83a341ea": {
+      "file": "images/028ef097+16da6f40+6e4cb3e5+83a341ea.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "16da6f40",
+        "6e4cb3e5",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+25fbf456+6e4cb3e5+83a341ea": {
+      "file": "images/028ef097+25fbf456+6e4cb3e5+83a341ea.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "25fbf456",
+        "6e4cb3e5",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "16da6f40+25fbf456+6e4cb3e5+83a341ea": {
+      "file": "images/16da6f40+25fbf456+6e4cb3e5+83a341ea.jpg",
+      "proposal_ids": [
+        "16da6f40",
+        "25fbf456",
+        "6e4cb3e5",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "028ef097+16da6f40+25fbf456+6e4cb3e5+83a341ea": {
+      "file": "images/028ef097+16da6f40+25fbf456+6e4cb3e5+83a341ea.jpg",
+      "proposal_ids": [
+        "028ef097",
+        "16da6f40",
+        "25fbf456",
+        "6e4cb3e5",
+        "83a341ea"
+      ],
+      "width": 1024,
+      "height": 683
+    }
+  },
+  "before_sha256": "72f47cc213dbb712b61ae44b0a7356827b4e84c3aa79d616cd7c555fff5bf2b9"
+}

@@ -1,0 +1,169 @@
+{
+  "title": "Exit 12N \u00b7 The crest",
+  "proposals": [
+    {
+      "id": "b89e31b9",
+      "label": "Hiking trail",
+      "location": "Wooded slope on the right"
+    },
+    {
+      "id": "6d0feed9",
+      "label": "Performance stage",
+      "location": "Far left corner of the open plaza area"
+    },
+    {
+      "id": "c3ba3534",
+      "label": "Community garden",
+      "location": "Slope side near the camera"
+    },
+    {
+      "id": "fa20e560",
+      "label": "Bench",
+      "location": "Right edge beside the hiking trail start"
+    }
+  ],
+  "images": {
+    "before": {
+      "file": "images/before.jpg",
+      "proposal_ids": []
+    },
+    "6d0feed9": {
+      "file": "images/6d0feed9.jpg",
+      "proposal_ids": [
+        "6d0feed9"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "b89e31b9": {
+      "file": "images/b89e31b9.jpg",
+      "proposal_ids": [
+        "b89e31b9"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "c3ba3534": {
+      "file": "images/c3ba3534.jpg",
+      "proposal_ids": [
+        "c3ba3534"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "fa20e560": {
+      "file": "images/fa20e560.jpg",
+      "proposal_ids": [
+        "fa20e560"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6d0feed9+b89e31b9": {
+      "file": "images/6d0feed9+b89e31b9.jpg",
+      "proposal_ids": [
+        "6d0feed9",
+        "b89e31b9"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6d0feed9+c3ba3534": {
+      "file": "images/6d0feed9+c3ba3534.jpg",
+      "proposal_ids": [
+        "6d0feed9",
+        "c3ba3534"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6d0feed9+fa20e560": {
+      "file": "images/6d0feed9+fa20e560.jpg",
+      "proposal_ids": [
+        "6d0feed9",
+        "fa20e560"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "b89e31b9+c3ba3534": {
+      "file": "images/b89e31b9+c3ba3534.jpg",
+      "proposal_ids": [
+        "b89e31b9",
+        "c3ba3534"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "b89e31b9+fa20e560": {
+      "file": "images/b89e31b9+fa20e560.jpg",
+      "proposal_ids": [
+        "b89e31b9",
+        "fa20e560"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "c3ba3534+fa20e560": {
+      "file": "images/c3ba3534+fa20e560.jpg",
+      "proposal_ids": [
+        "c3ba3534",
+        "fa20e560"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6d0feed9+b89e31b9+c3ba3534": {
+      "file": "images/6d0feed9+b89e31b9+c3ba3534.jpg",
+      "proposal_ids": [
+        "6d0feed9",
+        "b89e31b9",
+        "c3ba3534"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6d0feed9+b89e31b9+fa20e560": {
+      "file": "images/6d0feed9+b89e31b9+fa20e560.jpg",
+      "proposal_ids": [
+        "6d0feed9",
+        "b89e31b9",
+        "fa20e560"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6d0feed9+c3ba3534+fa20e560": {
+      "file": "images/6d0feed9+c3ba3534+fa20e560.jpg",
+      "proposal_ids": [
+        "6d0feed9",
+        "c3ba3534",
+        "fa20e560"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "b89e31b9+c3ba3534+fa20e560": {
+      "file": "images/b89e31b9+c3ba3534+fa20e560.jpg",
+      "proposal_ids": [
+        "b89e31b9",
+        "c3ba3534",
+        "fa20e560"
+      ],
+      "width": 1024,
+      "height": 683
+    },
+    "6d0feed9+b89e31b9+c3ba3534+fa20e560": {
+      "file": "images/6d0feed9+b89e31b9+c3ba3534+fa20e560.jpg",
+      "proposal_ids": [
+        "6d0feed9",
+        "b89e31b9",
+        "c3ba3534",
+        "fa20e560"
+      ],
+      "width": 1024,
+      "height": 683
+    }
+  },
+  "before_sha256": "dd1cfdda4f05f8fe31c9d1d8a0ec842f808c29643ba64fddd27509f5a80f2874"
+}
