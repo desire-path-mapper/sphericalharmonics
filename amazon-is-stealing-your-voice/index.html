@@ -151,17 +151,20 @@
         // The whole table is fetched, whatever the address, so the request says nothing about it.
         let table = null;
         const load = () => (table ??= fetch('districts.json?v=1').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch((e) => { table = null; throw e; }));
-        let turn = 0, looked = '';
-        async function look() {
+        // Asking again about the same address waits for the answer already on its way.
+        let turn = 0, looked = '', answer = null;
+        function look() {
             const text = $('address').value.trim();
-            if (text === looked) return;
+            if (text !== looked) { looked = text; answer = resolve(text); }
+            return answer;
+        }
+        async function resolve(text) {
             const mine = ++turn;
-            looked = text;
             $('member').value = '';
             if (!text) { $('found').textContent = ''; return; }
             let matches;
             try { matches = FindDistrict.find(await load(), text).matches; }
-            catch (e) { if (mine === turn) { looked = ''; $('found').textContent = 'The lookup did not load. Please choose your Council member below.'; } return; }
+            catch (e) { if (mine === turn) { $('found').textContent = 'The lookup did not load. Please choose your Council member below.'; } return; }
             if (mine !== turn) return;
             const districts = [...new Set(matches.map((m) => m.district))];
             if (districts.length === 1) {
