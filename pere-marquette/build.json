@@ -1,17 +1,17 @@
 {
- "build": "20261224T132318Z-116c1ff",
- "entry": "assets/index-Cqsk1AZy.js",
+ "build": "20261203T034436Z-a692195",
+ "entry": "assets/index-D64efoo-.js",
  "css": [
   "assets/index-DvNeBVub.css"
  ],
  "integrity": {
   "assets/20-route-in-a-worker-B0UnfRj9.js": "sha384-mk4quRvHbHshlW6a7Xi+PosGnovm3LGG2XY2x5/7Q2nYDi5ORX12UBS2XoYA97iv",
-  "assets/index-Cqsk1AZy.js": "sha384-/lDxtJ+O2jKbqP4SemuA+evaErGuUdTDlC1aUZCfxKUpVy0kuw5okOIGNXzdjfO9",
+  "assets/index-D64efoo-.js": "sha384-sYMHJaiE+qSB9Zkdc3jHZaxFPgQ+Cc+4uZ1z55ry7GLKe7MeM1nTXOiAu+htloCz",
   "assets/index-DvNeBVub.css": "sha384-iSaJ5mSC2n8yWUqrkG2YnJzVUVNegpmjjR3J+OBwDJvjc32a6iDvDLsFABAZkHTv"
  },
- "content": "5ac0e0f1eb837677e4fc2c73f20f03ef92fe1f839aa8385602db4b8be6cae6f6",
+ "content": "db806ada6da316d0408346ad40d14a634ba263b811d5c79d9b1aefaf6107c803",
  "env": "pere-marquette",
- "commit": "116c1ff39de530543d5b23f3dbf7e137540ad6df",
+ "commit": "a69219556aceb289910a22dc18213c0406050e97",
  "area": "pere-marquette",
- "publishedAt": "2026-12-24T13:35:17Z"
+ "publishedAt": "2026-12-03T04:10:01Z"
 }
