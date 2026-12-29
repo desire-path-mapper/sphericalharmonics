@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open problems · Spherical Harmonics</title>
+    <link rel="stylesheet" href="/assets/site.css?v=20261027a">
+    <meta name="description" content="These are the problems we run into when a neighborhood tries to redesign its own public space.">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#faf3e5">
+    <meta name="color-scheme" content="light">
+    <script>
+        // Same as the home page: light unless this reader chose dark there.
+        (function () {
+            var theme = 'light';
+            try { if (localStorage.getItem('sh-theme') === 'dark') theme = 'dark'; } catch (e) {}
+            document.documentElement.dataset.theme = theme;
+            if (theme === 'dark') {
+                document.querySelector('meta[name="theme-color"]').content = '#18130d';
+                document.querySelector('meta[name="color-scheme"]').content = 'dark';
+            }
+        })();
+    </script>
+    <link rel="canonical" href="https://sphericalharmonics.org/open-problems/">
+    <meta property="og:title" content="Open problems">
+    <meta property="og:description" content="These are the problems we run into when a neighborhood tries to redesign its own public space.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://sphericalharmonics.org/open-problems/">
+    <meta property="og:image" content="https://sphericalharmonics.org/og-image-2026-10.jpg">
+    <meta property="og:site_name" content="Spherical Harmonics">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="/favicon.png?v=2">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=2">
+    <style>
+        .article { max-width: 38rem; margin: 0 auto; padding: 2.5rem var(--gutter) 4rem; }
+        .article h1 { font-size: clamp(2rem, 6vw, 2.8rem); font-weight: 500; line-height: 1.1; text-wrap: balance; margin-bottom: 1.5rem; }
+        .article h2 { font-size: var(--fs-large); font-weight: 700; line-height: 1.3; margin: 3rem 0 0.8rem; }
+        .article p { margin-bottom: 1em; overflow-wrap: break-word; }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="masthead">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Dark mode" title="Dark mode">
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+        </button>
+        <div class="masthead-lockup">
+            <img src="/logo_header.png" alt="Spherical Harmonics logo: a carved wooden sphere with a brass harmonica at its equator" class="logo">
+            <h1><a href="/">Spherical Harmonics</a></h1>
+        </div>
+    </header>
+
+    <div class="rule-wrap"><div class="double-rule"></div></div>
+
+    <nav class="section-nav" aria-label="Sections">
+        <a href="/#mission">Mission</a>
+        <a href="/#demo">City Edit</a>
+        <a href="/#newsletter">Newsletter</a>
+        <a href="/#people">People</a>
+        <a href="/#gallery">Gallery</a>
+        <a href="/shop/">Shop</a>
+        <a href="mailto:brook@sphericalharmonics.org">Contact</a>
+        <a class="nav-donate" href="https://donorbox.org/support-spherical-harmonics">Donate</a>
+    </nav>
+
+    <main class="article" id="main">
+        <h1>Open problems</h1>
+        <p>These are the problems we run into when a neighborhood tries to redesign its own public space. We don't know how to solve them. Each one says what we need, what would count as a solution, and who we think could solve it. If one of them is yours, write to us at <a href="mailto:eric@sphericalharmonics.org">eric@sphericalharmonics.org</a>.</p>
+        <h2>0.1 The Stalled Space Problem</h2>
+        <p><em>Tags:</em> search, public records</p>
+        <p>Step 0, find the space.</p>
+        <p><em>Problem:</em> Given a city's public records (permits, board minutes, capital budgets, local press), find the public space in each district whose "temporary" closure is held up by agencies failing to agree, and not by engineering.</p>
+        <p><em>Solved when:</em> on districts the method has never seen, its top three include the space that local experts name independently, with a dated source for every claim.</p>
+        <p><em>You might be:</em> a search or ranking researcher, or an investigative reporter who codes.</p>
+        <h2>0.2 How Long Is Temporary?</h2>
+        <p><em>Tags:</em> forecasting, public records</p>
+        <p>Step 0, find the space.</p>
+        <p><em>Problem:</em> On the day a closure is announced, estimate the probability distribution of when it will end. Most closures in the data haven't ended yet, and official dates are often wrong.</p>
+        <p><em>Solved when:</em> forecasts are calibrated out of sample and beat the agency's own published dates.</p>
+        <p><em>You might be:</em> a survival analyst, an actuary, or a forecaster with a public track record.</p>
+        <h2>1.1 The Feasibility Field</h2>
+        <p><em>Tags:</em> digital twin, forecasting</p>
+        <p>Step 1, build the digital twin.</p>
+        <p><em>Problem:</em> For any point in a city and any object (a bench, a crosswalk, a tree), compute whether it can legally and physically go there, what it would cost, and whose approval it needs. The inputs are incomplete: buried pipes, unclear ownership, rules written in prose.</p>
+        <p><em>Solved when:</em> tested on projects already built, the 90% cost intervals contain the real cost 90% of the time, and the list of approvals matches the real one.</p>
+        <p><em>You might be:</em> a civil engineer, a geospatial modeler, or a quant who prices things with missing data.</p>
+        <h2>1.2 The Same Idea Problem</h2>
+        <p><em>Tags:</em> language, participation</p>
+        <p>Step 1, build the digital twin.</p>
+        <p><em>Problem:</em> One person leaves a voice note, another posts a photo, a third draws on a map. Decide when they are asking for the same thing, and merge them without changing what anyone meant.</p>
+        <p><em>Solved when:</em> each author, shown the merged proposal, says it is what they asked for, and no merge hides a disagreement.</p>
+        <p><em>You might be:</em> a computational linguist, or a philosopher of language who can write tests.</p>
+        <h2>2.1 The Missing Voice Problem</h2>
+        <p><em>Tags:</em> participation, fairness</p>
+        <p>Step 2, reach the people it affects.</p>
+        <p><em>Problem:</em> From the people who have spoken, infer who hasn't, and which of them would change the result if they did.</p>
+        <p><em>Solved when:</em> the method names a group in advance, predicts how the ranking of proposals will move once they take part, and is right more often than a demographic quota.</p>
+        <p><em>You might be:</em> a survey statistician, a community organizer, or someone who works on active learning.</p>
+        <h2>3.1 Does Being There Change What People Want?</h2>
+        <p><em>Tags:</em> experiments, preferences</p>
+        <p>Step 3, walk the site together.</p>
+        <p><em>Problem:</em> After walking a site together, people often propose different things. Did the walk change their preferences, or reveal ones they already had? If the two can be told apart, which should a city act on?</p>
+        <p><em>Solved when:</em> an experiment separates the two effects and is replicated at a second site.</p>
+        <p><em>You might be:</em> a behavioral economist, an environmental psychologist, or a philosopher of preference.</p>
+        <h2>4.1 Representative Reach</h2>
+        <p><em>Tags:</em> participation, fairness</p>
+        <p>Step 4, promote it.</p>
+        <p><em>Problem:</em> Social platforms find the people most likely to engage. A public decision needs the people most affected. With a fixed budget, choose posts, flyers and places so that those who respond resemble those who live with the result.</p>
+        <p><em>Solved when:</em> for a budget set in advance, the gap between participants and the affected population stays under a stated bound, and the bound holds in a second neighborhood.</p>
+        <p><em>You might be:</em> an ads or recommender engineer, or a sampling statistician.</p>
+        <h2>5.1 The Designer Problem</h2>
+        <p><em>Tags:</em> design, participation</p>
+        <p>Step 5, run the workshop.</p>
+        <p><em>Problem:</em> Most people aren't architects. Find a process by which a group of non-experts produces a design that experts rate as highly as one of their own, and that the group still recognizes as its work.</p>
+        <p><em>Solved when:</em> in a blind review, professionals rate the group's design on par with a commissioned one, and most participants say it is theirs.</p>
+        <p><em>You might be:</em> an architect, a game designer, or a researcher in human-computer interaction.</p>
+        <h2>5.2 Agreement Without Consensus</h2>
+        <p><em>Tags:</em> fairness, negotiation, proofs</p>
+        <p>Step 5, run the workshop.</p>
+        <p><em>Problem:</em> Averaging what people want can produce a place nobody wants. Find a way to divide a space, or its hours, so that groups who disagree each get something they would choose, without a single winning plan.</p>
+        <p><em>Solved when:</em> the method produces an allocation that every group prefers to the compromise plan, or proves that none exists for that site.</p>
+        <p><em>You might be:</em> a mechanism designer, a fair-division theorist, or a mediator.</p>
+        <h2>6.1 The Compatible Set</h2>
+        <p><em>Tags:</em> voting, fairness, proofs</p>
+        <p>Step 6, keep people voting until the meeting.</p>
+        <p><em>Problem:</em> People vote on proposals that overlap on the map, and some votes are conditional ("I want this only if that is built too"). Choose the set of proposals that fit together and honor the most votes, fast enough to run on a phone, in a way that can't be gamed by voting strategically.</p>
+        <p><em>Solved when:</em> there is an algorithm with a proven bound on how far it falls from the best set, and a proven limit on what a dishonest voter can gain.</p>
+        <p><em>You might be:</em> a theorist in social choice or approximation algorithms, or a market designer.</p>
+        <h2>7.1 From Evidence to Pavement</h2>
+        <p><em>Tags:</em> experiments, public records</p>
+        <p>Step 7, present to the community board.</p>
+        <p><em>Problem:</em> A community board vote is advisory. Estimate how much a resident-made proposal changes what actually gets built, compared with what would have happened anyway.</p>
+        <p><em>Solved when:</em> a study with a credible comparison group gives an effect size, including if the answer is zero.</p>
+        <p><em>You might be:</em> a causal inference researcher, a political scientist, or a former city official.</p>
+        <h2>7.2 Who Gets the Value?</h2>
+        <p><em>Tags:</em> forecasting, funding</p>
+        <p>Step 7, present to the community board.</p>
+        <p><em>Problem:</em> A better public space raises the value of the land around it. Forecast that gain before it happens, and design a way to return part of it to maintenance and to current residents without pushing them out.</p>
+        <p><em>Solved when:</em> the forecast holds on a past project it wasn't fitted to, and the mechanism is legal in at least one city.</p>
+        <p><em>You might be:</em> a quant, an urban economist, or a municipal finance lawyer.</p>
+    </main>
+    <script>
+        // The header's dark-mode switch, as on the home page.
+        (function () {
+            var root = document.documentElement;
+            var button = document.getElementById('theme-toggle');
+            function apply(theme) {
+                root.dataset.theme = theme;
+                var dark = theme === 'dark';
+                button.setAttribute('aria-pressed', dark ? 'true' : 'false');
+                button.setAttribute('aria-label', dark ? 'Light mode' : 'Dark mode');
+                button.title = dark ? 'Light mode' : 'Dark mode';
+                document.querySelector('meta[name="theme-color"]').content = dark ? '#18130d' : '#faf3e5';
+                document.querySelector('meta[name="color-scheme"]').content = dark ? 'dark' : 'light';
+            }
+            apply(root.dataset.theme === 'dark' ? 'dark' : 'light');
+            button.addEventListener('click', function () {
+                var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+                apply(next);
+                try { localStorage.setItem('sh-theme', next); } catch (e) {}
+            });
+        })();
+    </script>
+</body>
+</html>
