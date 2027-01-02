@@ -1,16 +1,17 @@
 {
- "build": "20261228T154143Z-5e1b102",
- "entry": "assets/index-D1zV2Dxg.js",
+ "build": "20270101T021800Z-b2b6ec3",
+ "entry": "assets/index-zZayJFid.js",
  "css": [
   "assets/index-CDsTwack.css"
  ],
  "integrity": {
   "assets/20-route-in-a-worker-B0UnfRj9.js": "sha384-mk4quRvHbHshlW6a7Xi+PosGnovm3LGG2XY2x5/7Q2nYDi5ORX12UBS2XoYA97iv",
   "assets/index-CDsTwack.css": "sha384-SwP6fyl8hKwJ48x5+WEMBH243Sgcg0BKWn4CION1lRJv0BfdCVZwwWJjMkejFFQV",
-  "assets/index-D1zV2Dxg.js": "sha384-YKsCAKkbEfP1pFuDItoEa+TVK7elazc2yHOIRQHmyCYAjqrRKQSJO0qHT1tzUtIc"
+  "assets/index-zZayJFid.js": "sha384-yNPbyvAHX+FbwclmlSTIGV4M/9F1BsHZy3dbJmnz5T8nP7Ep4iaBF7AMU6HdCKkq"
  },
- "content": "cc930bd37976f0c9bbab351c05c1010d9776497e739980939b1a199d367eb700",
+ "content": "30e2c507fb3ff2cac73142223b20deb3364c7dacef4ceb81f0d841b763686b6a",
  "env": "riverside",
- "commit": "5e1b1023f9b5a4a75a031843b9018bf99e204403",
- "area": "riverside-85-120"
+ "commit": "b2b6ec3105b579ecd532a81adee26432644ad46f",
+ "area": "riverside-85-120",
+ "publishedAt": "2027-01-02T00:57:14Z"
 }
